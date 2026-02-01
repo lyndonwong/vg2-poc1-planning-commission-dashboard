@@ -1,0 +1,13 @@
+vote_id,project_id,meeting_date,vote_type,commissioner_name,vote_cast,vote_outcome,vote_count
+VOTE-2025-08-04-001,PC-2025-001,2025-08-04,Motion to Approve,Kristen Clements,Aye,Passed,5-0-0
+VOTE-2025-08-04-002,PC-2025-001,2025-08-04,Motion to Approve,Summer Bundy,Aye,Passed,5-0-0
+VOTE-2025-08-04-003,PC-2025-001,2025-08-04,Motion to Approve,Twisha Anand,Aye,Passed,5-0-0
+VOTE-2025-08-04-004,PC-2025-001,2025-08-04,Motion to Approve,Frank Kenniasty,Aye,Passed,5-0-0
+VOTE-2025-08-04-005,PC-2025-001,2025-08-04,Motion to Approve,Jorge Tapias,Aye,Passed,5-0-0
+VOTE-2025-08-18-001,PC-2025-002,2025-08-18,Motion to Approve,Kristen Clements,Aye,Passed,5-0-0
+VOTE-2025-09-02-001,PC-2025-003,2025-09-02,Motion to Approve,Summer Bundy,Aye,Passed,5-0-0
+VOTE-2025-10-06-001,PC-2025-004,2025-10-06,Motion to Approve,Twisha Anand,Aye,Passed,4-0-0
+VOTE-2025-10-06-002,PC-2025-004,2025-10-06,Motion to Approve,Jorge Tapias,Absent,Passed,4-0-0
+VOTE-2025-11-03-001,PC-2025-006,2025-11-03,Motion to Approve,Frank Kenniasty,Aye,Passed,4-0-0
+VOTE-2025-11-17-001,PC-2025-007,2025-11-17,Motion to Approve,Jorge Tapias,Aye,Passed,5-0-0
+VOTE-2025-12-15-001,PC-2025-008,2025-12-15,Motion to Approve,Twisha Anand,Aye,Passed,4-0-0
